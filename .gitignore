@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+**/build/
+.scannerwork/
+
+# JVM
+*.class
+*.hprof
+hs_err_pid*
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example

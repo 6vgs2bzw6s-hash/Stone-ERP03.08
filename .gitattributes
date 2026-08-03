@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.bat text eol=crlf
+
+*.java text diff=java
+*.kt text diff=kotlin
+*.kts text diff=kotlin

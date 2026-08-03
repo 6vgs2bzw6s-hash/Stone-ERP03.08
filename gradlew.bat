@@ -1,0 +1,14 @@
+@rem SPDX-License-Identifier: Apache-2.0
+@if "%DEBUG%"=="" @echo off
+setlocal
+
+set "APP_HOME=%~dp0"
+if defined JAVA_HOME (
+    set "JAVACMD=%JAVA_HOME%\bin\java.exe"
+) else (
+    set "JAVACMD=java.exe"
+)
+
+"%JAVACMD%" %JAVA_OPTS% %GRADLE_OPTS% -classpath "%APP_HOME%gradle\wrapper\gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain %*
+set "EXIT_CODE=%ERRORLEVEL%"
+endlocal & exit /b %EXIT_CODE%
