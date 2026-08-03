@@ -1,7 +1,7 @@
 [versions]
 archunit = "1.4.1"
 checkstyle = "10.21.4"
-dependency-check = "12.1.0"
+dependency-check = "12.2.2"
 google-java-format = "1.25.2"
 gradle = "8.14.3"
 jacoco = "0.8.13"
